@@ -1,0 +1,5 @@
+{
+  "price": 80,
+  "card": {"name": "储值卡", "cost": 100, "grants": [0], "kind": "recharge", "min_spend": 100, "give": "110"},
+  "coupons": [{"id": 0, "type": "platform", "threshold": 50, "discount": 10, "card_required": true}]
+}

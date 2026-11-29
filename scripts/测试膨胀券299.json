@@ -1,0 +1,8 @@
+{
+  "price": 800,
+  "coupons": [
+    {"id": 0, "type": "platform", "threshold": 480, "discount": 60,
+     "inflate": {"threshold": 1000, "discount": 125}}
+  ],
+  "fillers": [{"id": "f2", "name": "凑单品B", "price": 299}]
+}

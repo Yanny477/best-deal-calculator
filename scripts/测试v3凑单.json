@@ -1,0 +1,11 @@
+{
+  "price": 450,
+  "category": "美妆",
+  "card": {"name": "美妆卡", "cost": 30, "grants": [3], "kind": "discount"},
+  "fillers": [{"id": "f1", "name": "毛巾", "price": 60}],
+  "coupons": [
+    {"id": 0, "type": "percent", "threshold": 300, "rate": 0.9, "applies_to": ["美妆"]},
+    {"id": 1, "type": "store", "threshold": 500, "discount": 80, "exclusive_with": []},
+    {"id": 3, "type": "card", "threshold": 400, "discount": 60, "card_required": true}
+  ]
+}

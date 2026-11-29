@@ -1,0 +1,7 @@
+{
+  "price": 1000,
+  "coupons": [
+    {"id": 0, "type": "platform", "threshold": 480, "discount": 60,
+     "inflate": {"threshold": 1000, "discount": 125}}
+  ]
+}

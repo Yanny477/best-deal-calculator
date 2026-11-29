@@ -1,0 +1,5 @@
+{
+  "price": 100,
+  "coupons": [{"id": 0, "type": "platform", "threshold": 200, "discount": 50}],
+  "fillers": [{"id": "f1", "name": "凑单品", "price": 100}]
+}

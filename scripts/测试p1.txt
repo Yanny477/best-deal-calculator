@@ -1,0 +1,72 @@
+C:\Users\Yan\Desktop\张妍-10241510477-best-deal-calculator\scripts>python calc.py --input q1.json
+{
+  "best": {
+    "combination": [
+      1,
+      2
+    ],
+    "final_price": 390
+  },
+  "all_valid": [
+    {
+      "combination": [],
+      "final_price": 500
+    },
+    {
+      "combination": [
+        0
+      ],
+      "final_price": 450
+    },
+    {
+      "combination": [
+        1
+      ],
+      "final_price": 420
+    },
+    {
+      "combination": [
+        2
+      ],
+      "final_price": 470
+    },
+    {
+      "combination": [
+        1,
+        2
+      ],
+      "final_price": 390
+    }
+  ],
+  "all_invalid": [
+    {
+      "combination": [
+        0,
+        1
+      ],
+      "reasons": [
+        "券 1 门槛 500 未满足（当前 450）"
+      ]
+    },
+    {
+      "combination": [
+        0,
+        2
+      ],
+      "reasons": [
+        "券 2 与券 0 互斥"
+      ]
+    },
+    {
+      "combination": [
+        0,
+        1,
+        2
+      ],
+      "reasons": [
+        "券 2 与券 0 互斥",
+        "券 1 门槛 500 未满足（当前 450）"
+      ]
+    }
+  ]
+}

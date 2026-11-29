@@ -1,0 +1,8 @@
+{
+  "price": 500,
+  "coupons": [
+    {"id": 0, "type": "platform", "threshold": 300, "discount": 50, "exclusive_with": [2]},
+    {"id": 1, "type": "store", "threshold": 500, "discount": 80, "exclusive_with": [2]},
+    {"id": 2, "type": "member", "threshold": 400, "discount": 30, "exclusive_with": [0,1]}
+  ]
+}

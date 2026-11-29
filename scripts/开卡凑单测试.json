@@ -1,0 +1,16 @@
+{
+  "price": 450,
+  "category": "美妆",
+  "card": {"name": "PLUS 会员", "cost": 30, "grants": [3]},
+  "fillers": [
+    {"id": "f1", "name": "毛巾", "price": 60},
+    {"id": "f2", "name": "袜子", "price": 55}
+  ],
+  "coupons": [
+    {"id": 0, "type": "store", "threshold": 500, "discount": 80, "exclusive_with": []},
+    {"id": 1, "type": "platform", "threshold": 200, "discount": 20, "exclusive_with": [0],
+     "applies_to": ["个护"]},
+    {"id": 3, "type": "card", "threshold": 300, "discount": 50, "exclusive_with": [],
+     "card_required": true}
+  ]
+}
